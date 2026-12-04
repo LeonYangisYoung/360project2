@@ -5,12 +5,15 @@
     --text-color: midnightblue;
     --white-color: white;
     --hero-color: lightsteelblue;
+
     --spacing-small: 8px;
     --spacing-medium: 16px;
     --spacing-large: 24px;
     --spacing-extra: 32px;
+
     --radius-small: 2px;
     --radius-medium: 4px;
+
     --bs-primary: var(--primary-color);
 }
 
@@ -62,7 +65,7 @@ main {
 
 .hero {
     background-color: var(--hero-color);
-    padding: 48px var(--spacing-extra);
+    padding: var(--spacing-extra);
     margin-bottom: var(--spacing-extra);
     border-radius: var(--radius-medium);
 }
@@ -76,6 +79,13 @@ main {
 .hero p {
     font-size: 18px;
     margin-bottom: 0;
+}
+
+.hero-image {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: var(--radius-small);
 }
 
 .library h2 {
@@ -187,5 +197,10 @@ main {
 
     .hero p {
         font-size: 16px;
+    }
+
+    .hero-image {
+        height: 180px;
+        margin-top: var(--spacing-medium);
     }
 }
