@@ -42,7 +42,71 @@
     </header>
 
     <main class="container">
-        <h1>Game Details</h1>
+        <h1 id="detail-title">Game Details</h1>
+        <p class="lead" id="detail-description"></p>
+
+        <div class="row g-4">
+            <section class="col-12 md:col-8">
+                <img id="detail-image" class="detail-image" src="images/detroit.webp" alt="Detroit: Become Human">
+
+                <div class="detail-section">
+                    <h2>Overview</h2>
+                    <p id="game-overview"></p>
+
+                    <p id="extra-description" hidden></p>
+
+                    <button class="btn btn-solid theme-primary" id="read-more" type="button" aria-expanded="false" aria-controls="extra-description">Read More</button>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Frequently Asked Questions</h2>
+
+                    <div class="accordion">
+                        <details class="accordion-item">
+                            <summary class="accordion-header">What type of game is it?</summary>
+                            <div class="accordion-body" id="faq-category"></div>
+                        </details>
+
+                        <details class="accordion-item">
+                            <summary class="accordion-header">When was it released?</summary>
+                            <div class="accordion-body" id="faq-year"></div>
+                        </details>
+
+                        <details class="accordion-item">
+                            <summary class="accordion-header">Who developed the game?</summary>
+                            <div class="accordion-body" id="faq-developer"></div>
+                        </details>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Key Features</h2>
+                    <ul id="game-features"></ul>
+                </div>
+            </section>
+
+            <aside class="col-12 md:col-4">
+                <div class="detail-sidebar">
+                    <h2>Game Information</h2>
+
+                    <div class="info-grid">
+                        <strong>Title</strong>
+                        <span id="info-title"></span>
+
+                        <strong>Category</strong>
+                        <span id="info-category"></span>
+
+                        <strong>Release Year</strong>
+                        <span id="info-year"></span>
+
+                        <strong>Developer</strong>
+                        <span id="info-developer"></span>
+                    </div>
+
+                    <a href="index.html" class="btn btn-solid theme-primary back-button">Back to Library</a>
+                </div>
+            </aside>
+        </div>
     </main>
 
     <footer class="site-footer">
