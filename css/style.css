@@ -477,3 +477,53 @@ html[data-bs-theme="dark"] #confirmation {
         padding: var(--spacing-medium);
     }
 }
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+    outline: 3px solid steelblue;
+    outline-offset: 3px;
+}
+
+.card-buttons {
+    flex-wrap: wrap;
+}
+
+.game-card .card-body {
+    flex: 1;
+}
+
+.game-category {
+    color: darkslateblue;
+}
+
+html[data-bs-theme="dark"] .game-category {
+    color: lightsteelblue;
+}
+
+@media (max-width: 390px) {
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .nav-actions {
+        gap: 8px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
