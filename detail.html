@@ -8,9 +8,48 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <header class="site-header">
+        <nav class="navbar md:navbar-expand" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">Game Library</a>
+
+                <button class="btn-icon navbar-toggler" type="button"
+                    data-bs-toggle="drawer" data-bs-target="#navigation"
+                    aria-controls="navigation" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" id="navigation" aria-labelledby="menuTitle">
+                    <div class="drawer-header">
+                        <h2 class="drawer-title" id="menuTitle">Menu</h2>
+                        <button class="btn-close" type="button" data-bs-dismiss="drawer" aria-label="Close"></button>
+                    </div>
+                    <div class="drawer-body">
+                        <div class="navbar-nav">
+                            <a class="nav-link" href="index.html">Home</a>
+                            <a class="nav-link active" aria-current="page" href="detail.html">Details</a>
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+
     <main class="container">
         <h1>Game Details</h1>
     </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <strong>Game Library</strong>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="index.html">Home</a>
+                <a href="detail.html">Details</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
 
     <script type="module" src="js/bootstrap.bundle.min.js"></script>
     <script src="js/data.js"></script>
