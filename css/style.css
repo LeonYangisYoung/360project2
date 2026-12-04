@@ -67,6 +67,26 @@ body {
     cursor: pointer;
 }
 
+.nav-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.saved-count {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#saved-count {
+    background-color: steelblue;
+    color: white;
+    padding: 4px 8px;
+    border-radius: var(--radius-small);
+}
+
 main {
     flex: 1;
     padding-top: var(--spacing-large);
@@ -165,6 +185,12 @@ main {
     border-radius: var(--radius-small);
     background-color: var(--primary-color);
     color: var(--white-color);
+}
+
+.card-buttons .save-button.saved {
+    background-color: darkgreen;
+    border-color: darkgreen;
+    color: white;
 }
 
 .site-footer {
