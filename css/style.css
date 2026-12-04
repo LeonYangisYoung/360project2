@@ -104,9 +104,22 @@ main {
 }
 
 .game-card h3 {
+    color: black;
     font-size: 18px;
     font-weight: bold;
     margin-bottom: var(--spacing-small);
+}
+
+.card-title {
+    color: black;
+}
+
+.card-text {
+    color: darkslategray;
+}
+
+.card-body {
+    color: black;
 }
 
 .game-category {
@@ -116,6 +129,7 @@ main {
 }
 
 .game-description {
+    color: darkslategray;
     font-size: 14px;
     line-height: 1.5;
     flex: 1;
