@@ -42,7 +42,64 @@
     </header>
 
     <main class="container">
-        <h1>Contact</h1>
+        <section class="contact-section">
+            <h1>Contact</h1>
+            <p>Share your feedback or game suggestions.</p>
+
+            <form id="contact-form">
+                <div class="row g-3">
+                    <div class="col-12 md:col-6">
+                        <label for="first-name" class="form-label">First Name</label>
+                        <input type="text" class="form-control" id="first-name" name="first-name" required>
+                    </div>
+
+                    <div class="col-12 md:col-6">
+                        <label for="last-name" class="form-label">Last Name</label>
+                        <input type="text" class="form-control" id="last-name" name="last-name" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="email" name="email" required>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="topic" class="form-label">Topic</label>
+                        <select class="form-select" id="topic" name="topic" required>
+                            <option value="">Select a topic</option>
+                            <option value="feedback">Feedback</option>
+                            <option value="suggestion">Game Suggestion</option>
+                            <option value="question">Question</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" name="message" rows="6" maxlength="500" required></textarea>
+                        <p class="character-count" aria-live="polite">
+                            <span id="character-count">0</span> / 500 characters
+                        </p>
+                    </div>
+
+                    <div class="col-12">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                            <label class="form-check-label" for="consent">
+                                I agree to submit this information.
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-solid theme-primary" id="send-button">Send</button>
+                    </div>
+                </div>
+            </form>
+
+            <p id="confirmation" role="status" hidden>
+                Thank you! Your form was completed successfully.
+            </p>
+        </section>
     </main>
 
     <footer class="site-footer">

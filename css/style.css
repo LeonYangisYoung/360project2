@@ -275,6 +275,61 @@ main {
     margin-top: var(--spacing-large);
 }
 
+.contact-section {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: var(--spacing-extra);
+    background-color: white;
+    color: black;
+    border: 1px solid lightgray;
+    border-radius: var(--radius-medium);
+}
+
+.contact-section h1 {
+    color: midnightblue;
+    margin-bottom: var(--spacing-medium);
+}
+
+.contact-section p {
+    color: darkslategray;
+}
+
+.contact-section .form-label {
+    font-weight: bold;
+    color: black;
+}
+
+.contact-section .form-control,
+.contact-section .form-select {
+    background-color: white;
+    color: black;
+    border: 1px solid gray;
+    border-radius: var(--radius-small);
+    padding: 10px;
+}
+
+.character-count {
+    text-align: right;
+    font-size: 14px;
+    margin-top: var(--spacing-small);
+}
+
+#send-button {
+    background-color: midnightblue;
+    color: white;
+    border-radius: var(--radius-small);
+    padding: 10px 24px;
+}
+
+#confirmation {
+    background-color: honeydew;
+    color: darkgreen;
+    border: 1px solid darkgreen;
+    padding: var(--spacing-medium);
+    margin-top: var(--spacing-large);
+    border-radius: var(--radius-small);
+}
+
 .site-footer {
     background-color: var(--primary-color);
     color: var(--white-color);
@@ -369,6 +424,31 @@ html[data-bs-theme="dark"] .accordion-body {
     color: lightgray;
 }
 
+html[data-bs-theme="dark"] .contact-section {
+    background-color: darkslategray;
+    color: white;
+    border-color: gray;
+}
+
+html[data-bs-theme="dark"] .contact-section h1,
+html[data-bs-theme="dark"] .contact-section .form-label {
+    color: white;
+}
+
+html[data-bs-theme="dark"] .contact-section p {
+    color: lightgray;
+}
+
+html[data-bs-theme="dark"] .contact-section .form-control,
+html[data-bs-theme="dark"] .contact-section .form-select {
+    background-color: black;
+    color: white;
+}
+
+html[data-bs-theme="dark"] #confirmation {
+    color: darkgreen;
+}
+
 @media (max-width: 768px) {
     .hero {
         padding: var(--spacing-large);
@@ -392,7 +472,8 @@ html[data-bs-theme="dark"] .accordion-body {
     }
 
     .detail-section,
-    .detail-sidebar {
+    .detail-sidebar,
+    .contact-section {
         padding: var(--spacing-medium);
     }
 }

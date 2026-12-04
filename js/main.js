@@ -5,6 +5,10 @@ const themeToggle = document.querySelector("#theme-toggle");
 const savedCount = document.querySelector("#saved-count");
 const detailTitle = document.querySelector("#detail-title");
 const readMore = document.querySelector("#read-more");
+const contactForm = document.querySelector("#contact-form");
+const message = document.querySelector("#message");
+const characterCount = document.querySelector("#character-count");
+const confirmation = document.querySelector("#confirmation");
 
 let savedGames = [];
 
@@ -169,12 +173,34 @@ function toggleReadMore() {
     }
 }
 
+// Update the message character count.
+function updateCharacterCount() {
+    characterCount.textContent = message.value.length;
+}
+
+// Display confirmation after form submission.
+function submitForm(event) {
+    event.preventDefault();
+
+    confirmation.hidden = false;
+    contactForm.reset();
+    updateCharacterCount();
+}
+
 if (themeToggle) {
     themeToggle.addEventListener("click", toggleTheme);
 }
 
 if (readMore) {
     readMore.addEventListener("click", toggleReadMore);
+}
+
+if (message) {
+    message.addEventListener("input", updateCharacterCount);
+}
+
+if (contactForm) {
+    contactForm.addEventListener("submit", submitForm);
 }
 
 renderGames();
