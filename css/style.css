@@ -57,6 +57,16 @@ body {
     color: var(--white-color);
 }
 
+#theme-toggle {
+    background-color: steelblue;
+    color: white;
+    border: 1px solid steelblue;
+    border-radius: var(--radius-small);
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
 main {
     flex: 1;
     padding-top: var(--spacing-large);
@@ -184,6 +194,45 @@ main {
 
 .footer-links a:hover {
     text-decoration: underline;
+}
+
+html[data-bs-theme="dark"] body {
+    background-color: black;
+    color: white;
+}
+
+html[data-bs-theme="dark"] .hero {
+    background-color: darkslategray;
+    color: white;
+}
+
+html[data-bs-theme="dark"] .game-card {
+    background-color: darkslategray;
+    border-color: gray;
+}
+
+html[data-bs-theme="dark"] .game-card h3 {
+    color: white;
+}
+
+html[data-bs-theme="dark"] .card-title {
+    color: white;
+}
+
+html[data-bs-theme="dark"] .card-text {
+    color: lightgray;
+}
+
+html[data-bs-theme="dark"] .card-body {
+    color: white;
+}
+
+html[data-bs-theme="dark"] .game-description {
+    color: lightgray;
+}
+
+html[data-bs-theme="dark"] .game-category {
+    color: lightsteelblue;
 }
 
 @media (max-width: 768px) {

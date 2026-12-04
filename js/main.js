@@ -1,6 +1,7 @@
 "use strict";
 
 const gameList = document.querySelector("#game-list");
+const themeToggle = document.querySelector("#theme-toggle");
 
 // Display game cards from the game data.
 function renderGames() {
@@ -24,6 +25,25 @@ function renderGames() {
             </article>
         </div>
     `).join("");
+}
+
+// Switch the page theme.
+function toggleTheme() {
+    const html = document.documentElement;
+
+    if (html.getAttribute("data-bs-theme") === "dark") {
+        html.setAttribute("data-bs-theme", "light");
+        themeToggle.textContent = "Dark Mode";
+        themeToggle.setAttribute("aria-pressed", "false");
+    } else {
+        html.setAttribute("data-bs-theme", "dark");
+        themeToggle.textContent = "Light Mode";
+        themeToggle.setAttribute("aria-pressed", "true");
+    }
+}
+
+if (themeToggle) {
+    themeToggle.addEventListener("click", toggleTheme);
 }
 
 renderGames();
