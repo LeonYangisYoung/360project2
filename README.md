@@ -32,3 +32,10 @@ Game Library is a responsive website that introduces eight video games. Users ca
 - Homepage Banner — Original source unknown.
 
 The links above are artwork reference pages. The original download URLs are unavailable.
+
+
+const parameters = new URLSearchParams(window.location.search);
+const gameId = Number(parameters.get("id"));
+const game = games.find(item => item.id === gameId) || games[0];
+const details = gameDetails[game.id - 1];
+This part was analyzed using AI, and it basically just figures out which game the user clicked on and guides them. AI just helped tidy up the initial code.
